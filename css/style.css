@@ -1,0 +1,150 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Cabeçalho */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: #111;
+  color: #fff;
+}
+
+.header nav a {
+  color: #fff;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+/* Hero */
+.hero {
+  background-image: url('../images/hero.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+}
+
+.hero-content h2 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+/* Sinopse */
+.sinopse {
+  padding: 50px 20px;
+  background-color: #f5f5f5;
+}
+
+.sinopse h2 {
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+.sinopse p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* Destaques */
+.destaques {
+  padding: 50px 20px;
+  background-color: #fff;
+}
+
+.destaques h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  width: 300px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  display: block;
+}
+
+.card h3 {
+  font-size: 20px;
+  padding: 10px;
+}
+
+.card p {
+  padding: 0 10px 10px;
+  font-size: 16px;
+}
+
+/* Trailer */
+.trailer {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.trailer a {
+  color: #ff0000;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* FAQ */
+.faq {
+  padding: 50px 20px;
+  background-color: #eee;
+}
+
+.faq-item {
+  margin-bottom: 15px;
+}
+
+.faq-question {
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+  background-color: #111;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.faq-answer {
+  display: none;
+  padding: 10px;
+  background-color: #fff;
+}
+
+/* Rodapé */
+.footer {
+  padding: 20px;
+  text-align: center;
+  background-color: #111;
+  color: #fff;
+}
